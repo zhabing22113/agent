@@ -1,0 +1,74 @@
+2026-04-18 20:11:46,993 - agent - INFO-middleware.py:43 - [log_before_model]状态即将调用模型，带有1:条消息: {'messages': [HumanMessage(content='CS2怎么玩', additional_kwargs={}, response_metadata={}, id='1440dd98-9751-48e3-afee-98c963a7eeea')]}
+2026-04-18 20:11:46,993 - agent - DEBUG-middleware.py:44 - [log_before_model]状态参数: CS2怎么玩
+2026-04-18 20:11:48,599 - agent - INFO-middleware.py:24 - [monitor_tool]执行工具调用: rag_summarize
+2026-04-18 20:11:48,599 - agent - INFO-middleware.py:25 - [monitor_tool]工具调用参数: {'query': 'CS2怎么玩'}
+2026-04-18 20:11:53,008 - agent - ERROR-middleware.py:35 - [monitor_tool]工具调用失败: 'ToolMessage' object has no attribute 'tool_call'
+2026-04-18 20:15:24,818 - agent - INFO-middleware.py:46 - [log_before_model]状态即将调用模型，带有1:条消息: {'messages': [HumanMessage(content='CS2怎么玩', additional_kwargs={}, response_metadata={}, id='4b9946f1-afd9-449f-86b8-ac966f639196')]}
+2026-04-18 20:15:24,818 - agent - DEBUG-middleware.py:47 - [log_before_model]状态参数: CS2怎么玩
+2026-04-18 20:15:27,288 - agent - INFO-middleware.py:25 - [monitor_tool]执行工具调用: rag_summarize
+2026-04-18 20:15:27,288 - agent - INFO-middleware.py:26 - [monitor_tool]工具调用参数: {'query': 'CS2怎么玩'}
+2026-04-18 20:15:31,565 - agent - INFO-middleware.py:30 - [monitor_tool]工具调用成功: rag_summarize
+2026-04-18 20:15:31,569 - agent - INFO-middleware.py:46 - [log_before_model]状态即将调用模型，带有3:条消息: {'messages': [HumanMessage(content='CS2怎么玩', additional_kwargs={}, response_metadata={}, id='4b9946f1-afd9-449f-86b8-ac966f639196'), AIMessage(content='', additional_kwargs={'tool_calls': [{'function': {'arguments': '{"query": "CS2怎么玩"}', 'name': 'rag_summarize'}, 'id': 'call_ccc14b30f5d64cf5abe5301d', 'index': 0, 'type': 'function'}]}, response_metadata={'model_name': 'qwen3-max', 'finish_reason': 'tool_calls', 'request_id': 'e7e11f63-04ca-9c80-b76f-40f4313a6f03', 'token_usage': {'input_tokens': 4107, 'output_tokens': 26, 'prompt_tokens_details': {'cached_tokens': 0}, 'total_tokens': 4133}}, id='lc_run--019da084-66a4-71e1-9803-23b34e9acf74-0', tool_calls=[{'name': 'rag_summarize', 'args': {'query': 'CS2怎么玩'}, 'id': 'call_ccc14b30f5d64cf5abe5301d', 'type': 'tool_call'}], invalid_tool_calls=[]), ToolMessage(content='新手建议先玩休闲模式，该模式无友军伤害、可复活、无经济限制，适合熟悉地图和练习枪法；之后可尝试死斗模式练习枪法和急停；熟练后再进入竞技模式。急停操作方法为：向某一方向移动时，松开当前移动键的瞬间按下反方向移动键（如按D右移，松开D后立即按A），使人物立刻静止，此时开枪可保证弹道精准。', name='rag_summarize', id='e5eec0e2-7ae9-4e3f-b1cf-f9334f37cf81', tool_call_id='call_ccc14b30f5d64cf5abe5301d')]}
+2026-04-18 20:15:31,569 - agent - DEBUG-middleware.py:47 - [log_before_model]状态参数: 新手建议先玩休闲模式，该模式无友军伤害、可复活、无经济限制，适合熟悉地图和练习枪法；之后可尝试死斗模式练习枪法和急停；熟练后再进入竞技模式。急停操作方法为：向某一方向移动时，松开当前移动键的瞬间按下反方向移动键（如按D右移，松开D后立即按A），使人物立刻静止，此时开枪可保证弹道精准。
+2026-04-18 20:17:11,783 - agent - INFO-middleware.py:46 - [log_before_model]状态即将调用模型，带有1:条消息: {'messages': [HumanMessage(content='CS2怎么玩', additional_kwargs={}, response_metadata={}, id='5fa40d1a-e1c4-4eea-a5d7-feb4424962e8')]}
+2026-04-18 20:17:11,785 - agent - DEBUG-middleware.py:47 - [log_before_model]状态参数: CS2怎么玩
+2026-04-18 20:17:13,477 - agent - INFO-middleware.py:25 - [monitor_tool]执行工具调用: rag_summarize
+2026-04-18 20:17:13,479 - agent - INFO-middleware.py:26 - [monitor_tool]工具调用参数: {'query': 'CS2怎么玩'}
+2026-04-18 20:17:17,854 - agent - INFO-middleware.py:30 - [monitor_tool]工具调用成功: rag_summarize
+2026-04-18 20:17:17,856 - agent - INFO-middleware.py:46 - [log_before_model]状态即将调用模型，带有3:条消息: {'messages': [HumanMessage(content='CS2怎么玩', additional_kwargs={}, response_metadata={}, id='5fa40d1a-e1c4-4eea-a5d7-feb4424962e8'), AIMessage(content='', additional_kwargs={'tool_calls': [{'function': {'arguments': '{"query": "CS2怎么玩"}', 'name': 'rag_summarize'}, 'id': 'call_7f2ddbdd68584dacab2f92b5', 'index': 0, 'type': 'function'}]}, response_metadata={'model_name': 'qwen3-max', 'finish_reason': 'tool_calls', 'request_id': '77c3225e-b652-9d81-a29d-3aaff2f391a9', 'token_usage': {'input_tokens': 4107, 'output_tokens': 26, 'prompt_tokens_details': {'cached_tokens': 0}, 'total_tokens': 4133}}, id='lc_run--019da086-087a-7413-a750-bdb69f460237-0', tool_calls=[{'name': 'rag_summarize', 'args': {'query': 'CS2怎么玩'}, 'id': 'call_7f2ddbdd68584dacab2f92b5', 'type': 'tool_call'}], invalid_tool_calls=[]), ToolMessage(content='新手建议先玩休闲模式，该模式无友军伤害、可复活、无经济限制，适合熟悉地图和练习枪法；掌握基础操作后可尝试死斗模式，重点练习枪法和急停技巧；熟练后再进入竞技模式。急停操作方法为：向某一方向移动时，松开当前移动键的瞬间按下反方向键（如按住D向右移动，松开D的同时按下A），使人物立即静止，此时开枪可保证弹道精准。', name='rag_summarize', id='252a94b7-ba08-42e3-9b62-303803524cde', tool_call_id='call_7f2ddbdd68584dacab2f92b5')]}
+2026-04-18 20:17:17,858 - agent - DEBUG-middleware.py:47 - [log_before_model]状态参数: 新手建议先玩休闲模式，该模式无友军伤害、可复活、无经济限制，适合熟悉地图和练习枪法；掌握基础操作后可尝试死斗模式，重点练习枪法和急停技巧；熟练后再进入竞技模式。急停操作方法为：向某一方向移动时，松开当前移动键的瞬间按下反方向键（如按住D向右移动，松开D的同时按下A），使人物立即静止，此时开枪可保证弹道精准。
+2026-04-18 20:19:14 | INFO  | middleware      | middleware.py:46 | [log_before_model]状态即将调用模型，带有1:条消息: {'messages': [HumanMessage(content='CS2怎么玩', additional_kwargs={}, response_metadata={}, id='961c1d64-66f9-4f92-b0d0-9652292ebbbc')]}
+2026-04-18 20:19:14 | DEBUG | middleware      | middleware.py:47 | [log_before_model]状态参数: CS2怎么玩
+2026-04-18 20:19:15 | INFO  | middleware      | middleware.py:25 | [monitor_tool]执行工具调用: rag_summarize
+2026-04-18 20:19:15 | INFO  | middleware      | middleware.py:26 | [monitor_tool]工具调用参数: {'query': 'CS2怎么玩'}
+2026-04-18 20:19:19 | INFO  | middleware      | middleware.py:30 | [monitor_tool]工具调用成功: rag_summarize
+2026-04-18 20:19:19 | INFO  | middleware      | middleware.py:46 | [log_before_model]状态即将调用模型，带有3:条消息: {'messages': [HumanMessage(content='CS2怎么玩', additional_kwargs={}, response_metadata={}, id='961c1d64-66f9-4f92-b0d0-9652292ebbbc'), AIMessage(content='', additional_kwargs={'tool_calls': [{'function': {'arguments': '{"query": "CS2怎么玩"}', 'name': 'rag_summarize'}, 'id': 'call_3e13517e95594987993e5233', 'index': 0, 'type': 'function'}]}, response_metadata={'model_name': 'qwen3-max', 'finish_reason': 'tool_calls', 'request_id': '2fc5d635-71e8-94b9-aeea-8b580b5ea85a', 'token_usage': {'input_tokens': 4107, 'output_tokens': 26, 'prompt_tokens_details': {'cached_tokens': 0}, 'total_tokens': 4133}}, id='lc_run--019da087-e6e9-7611-a01b-eb65d305dc36-0', tool_calls=[{'name': 'rag_summarize', 'args': {'query': 'CS2怎么玩'}, 'id': 'call_3e13517e95594987993e5233', 'type': 'tool_call'}], invalid_tool_calls=[]), ToolMessage(content='新手建议先玩休闲模式，该模式无友军伤害、可复活、无经济限制，适合熟悉地图和练习枪法；掌握基础后可尝试死斗模式，重点练习枪法和急停技巧；熟练后再进入竞技模式。急停操作方法为：向某一方向移动时，松开当前移动键的瞬间按下反方向键（如按住D向右移动，松开D的同时按下A），使人物立即静止，此时开枪可保证弹道精准。', name='rag_summarize', id='db0e9da6-84be-4929-a165-33594d2bd36e', tool_call_id='call_3e13517e95594987993e5233')]}
+2026-04-18 20:19:19 | DEBUG | middleware      | middleware.py:47 | [log_before_model]状态参数: 新手建议先玩休闲模式，该模式无友军伤害、可复活、无经济限制，适合熟悉地图和练习枪法；掌握基础后可尝试死斗模式，重点练习枪法和急停技巧；熟练后再进入竞技模式。急停操作方法为：向某一方向移动时，松开当前移动键的瞬间按下反方向键（如按住D向右移动，松开D的同时按下A），使人物立即静止，此时开枪可保证弹道精准。
+2026-04-18 20:21:06 | INFO  | rag_service     | rag_service.py:28 | RagSummarizeService 初始化成功
+2026-04-18 20:21:06 | INFO  | middleware      | middleware.py:46 | [log_before_model]状态即将调用模型，带有1:条消息: {'messages': [HumanMessage(content='CS2怎么玩', additional_kwargs={}, response_metadata={}, id='10c31984-77c1-4664-b908-fecd6c36c84c')]}
+2026-04-18 20:21:06 | DEBUG | middleware      | middleware.py:47 | [log_before_model]状态参数: CS2怎么玩
+2026-04-18 20:21:09 | INFO  | middleware      | middleware.py:25 | [monitor_tool]执行工具调用: rag_summarize
+2026-04-18 20:21:09 | INFO  | middleware      | middleware.py:26 | [monitor_tool]工具调用参数: {'query': 'CS2怎么玩'}
+2026-04-18 20:21:09 | INFO  | rag_service     | rag_service.py:40 | 向量检索启动 | 查询词: CS2怎么玩
+2026-04-18 20:21:09 | INFO  | rag_service     | rag_service.py:42 | 向量检索完成 | 命中文档数: 3
+2026-04-18 20:21:09 | INFO  | rag_service     | rag_service.py:69 | RAG链启动 | 参考资料长度: 857字符
+2026-04-18 20:21:13 | INFO  | rag_service     | rag_service.py:73 | RAG链执行成功 | 生成结果长度: 145字符
+2026-04-18 20:21:13 | INFO  | middleware      | middleware.py:30 | [monitor_tool]工具调用成功: rag_summarize
+2026-04-18 20:21:13 | INFO  | middleware      | middleware.py:46 | [log_before_model]状态即将调用模型，带有3:条消息: {'messages': [HumanMessage(content='CS2怎么玩', additional_kwargs={}, response_metadata={}, id='10c31984-77c1-4664-b908-fecd6c36c84c'), AIMessage(content='', additional_kwargs={'tool_calls': [{'function': {'arguments': '{"query": "CS2怎么玩"}', 'name': 'rag_summarize'}, 'id': 'call_1b3f19b90d7c4078a9a77882', 'index': 0, 'type': 'function'}]}, response_metadata={'model_name': 'qwen3-max', 'finish_reason': 'tool_calls', 'request_id': 'a6a6880e-1557-94b1-be4b-7837d4be0e40', 'token_usage': {'input_tokens': 4107, 'output_tokens': 26, 'prompt_tokens_details': {'cached_tokens': 0}, 'total_tokens': 4133}}, id='lc_run--019da089-9edd-74c2-bff5-0a4e21d10fce-0', tool_calls=[{'name': 'rag_summarize', 'args': {'query': 'CS2怎么玩'}, 'id': 'call_1b3f19b90d7c4078a9a77882', 'type': 'tool_call'}], invalid_tool_calls=[]), ToolMessage(content='新手建议先玩休闲模式，该模式无友军伤害、可复活、无经济限制，适合熟悉地图和练习枪法；掌握基础后可尝试死斗模式，重点练习急停射击；熟练后再进入竞技模式。急停操作方法为：向某一方向移动时，松开当前移动键的瞬间按下反方向键（如按D右移，松开D后立即按A），使角色立刻静止，此时开枪可保证弹道精准。', name='rag_summarize', id='1dbead9b-a032-49df-9753-9abf8ffc0fca', tool_call_id='call_1b3f19b90d7c4078a9a77882')]}
+2026-04-18 20:21:13 | DEBUG | middleware      | middleware.py:47 | [log_before_model]状态参数: 新手建议先玩休闲模式，该模式无友军伤害、可复活、无经济限制，适合熟悉地图和练习枪法；掌握基础后可尝试死斗模式，重点练习急停射击；熟练后再进入竞技模式。急停操作方法为：向某一方向移动时，松开当前移动键的瞬间按下反方向键（如按D右移，松开D后立即按A），使角色立刻静止，此时开枪可保证弹道精准。
+2026-04-18 20:22:31 | INFO  | rag_service     | rag_service.py:28 | RagSummarizeService 初始化成功
+2026-04-18 20:22:31 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: CS2怎么玩
+2026-04-18 20:22:31 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-18 20:22:32 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-18 20:22:32 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: rag_summarize
+2026-04-18 20:22:32 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'query': 'CS2怎么玩'}
+2026-04-18 20:22:32 | INFO  | rag_service     | rag_service.py:40 | 向量检索启动 | 查询词: CS2怎么玩
+2026-04-18 20:22:33 | INFO  | rag_service     | rag_service.py:42 | 向量检索完成 | 命中文档数: 3
+2026-04-18 20:22:33 | INFO  | rag_service     | rag_service.py:69 | RAG链启动 | 参考资料长度: 857字符
+2026-04-18 20:22:37 | INFO  | rag_service     | rag_service.py:73 | RAG链执行成功 | 生成结果长度: 154字符
+2026-04-18 20:22:37 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: rag_summarize
+2026-04-18 20:22:37 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 新手建议先玩休闲模式，该模式无友军伤害、可复活、无经济限制，适合熟悉地图和练习枪法；掌握基础操作后可尝试死斗模式，重点练...
+2026-04-18 20:22:37 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-18 20:23:32 | INFO  | rag_service     | rag_service.py:28 | RagSummarizeService 初始化成功
+2026-04-18 20:23:32 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 生成用户001的报告
+2026-04-18 20:23:32 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-18 20:23:35 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-18 20:23:35 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: fill_context_for_report
+2026-04-18 20:23:35 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {}
+2026-04-18 20:23:35 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: fill_context_for_report
+2026-04-18 20:23:35 | INFO  | middleware      | middleware.py:46 | 模式切换 -> 已激活报告生成模式
+2026-04-18 20:23:35 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: null
+2026-04-18 20:23:35 | DEBUG | middleware      | middleware.py:89 | 提示词切换 -> 使用报告生成专用提示词
+2026-04-18 20:23:37 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-18 20:23:37 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: get_current_month
+2026-04-18 20:23:37 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'month': '2025-04'}
+2026-04-18 20:23:37 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: get_current_month
+2026-04-18 20:23:37 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 5 | 最新输入: 2025-10
+2026-04-18 20:23:37 | DEBUG | middleware      | middleware.py:89 | 提示词切换 -> 使用报告生成专用提示词
+2026-04-18 20:23:39 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-18 20:23:39 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: get_user_usage_records
+2026-04-18 20:23:39 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'user_id': '001', 'month': '2025-10'}
+2026-04-18 20:23:39 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: get_user_usage_records
+2026-04-18 20:23:39 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 7 | 最新输入: {'特征': '知识查询', '询问问题': '大模型是如何工作的？', '所在城市': '上海'}
+{'特征': '日...
+2026-04-18 20:23:39 | DEBUG | middleware      | middleware.py:89 | 提示词切换 -> 使用报告生成专用提示词

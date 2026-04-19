@@ -1,0 +1,211 @@
+2026-04-15 05:13:00,969 - agent - INFO-vector_store.py:62 - Loading file C:\Users\ccc\Desktop\newcode\agent\data\external\cs2_100问.txt...
+2026-04-15 05:13:01,856 - agent - ERROR-vector_store.py:80 - Error loading file C:\Users\ccc\Desktop\newcode\agent\data\external\cs2_100问.txt: status_code: 400 
+ code: InvalidParameter 
+ message: <400> InternalError.Algo.InvalidParameter: Value error, batch size is invalid, it should not be larger than 10.: input.contents
+Traceback (most recent call last):
+  File "C:\Users\ccc\Desktop\newcode\agent\rag\vector_store.py", line 75, in load_document
+    self.vector_store.add_documents(split_documents)
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\langchain_core\vectorstores\base.py", line 282, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\langchain_chroma\vectorstores.py", line 508, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 145, in embed_documents
+    embeddings = embed_with_retry(
+                 ^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 73, in embed_with_retry
+    return _embed_with_retry(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\tenacity\__init__.py", line 336, in wrapped_f
+    return copy(f, *args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\tenacity\__init__.py", line 475, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\tenacity\__init__.py", line 376, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\tenacity\__init__.py", line 398, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ccc\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ccc\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\tenacity\__init__.py", line 478, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 60, in _embed_with_retry
+    raise ValueError(
+ValueError: status_code: 400 
+ code: InvalidParameter 
+ message: <400> InternalError.Algo.InvalidParameter: Value error, batch size is invalid, it should not be larger than 10.: input.contents
+2026-04-15 05:13:01,860 - agent - INFO-vector_store.py:62 - Loading file C:\Users\ccc\Desktop\newcode\agent\data\external\比赛介绍.txt...
+2026-04-15 05:13:02,483 - agent - ERROR-vector_store.py:80 - Error loading file C:\Users\ccc\Desktop\newcode\agent\data\external\比赛介绍.txt: status_code: 400 
+ code: InvalidParameter 
+ message: <400> InternalError.Algo.InvalidParameter: Value error, batch size is invalid, it should not be larger than 10.: input.contents
+Traceback (most recent call last):
+  File "C:\Users\ccc\Desktop\newcode\agent\rag\vector_store.py", line 75, in load_document
+    self.vector_store.add_documents(split_documents)
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\langchain_core\vectorstores\base.py", line 282, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\langchain_chroma\vectorstores.py", line 508, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 145, in embed_documents
+    embeddings = embed_with_retry(
+                 ^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 73, in embed_with_retry
+    return _embed_with_retry(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\tenacity\__init__.py", line 336, in wrapped_f
+    return copy(f, *args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\tenacity\__init__.py", line 475, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\tenacity\__init__.py", line 376, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\tenacity\__init__.py", line 398, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ccc\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ccc\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\tenacity\__init__.py", line 478, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 60, in _embed_with_retry
+    raise ValueError(
+ValueError: status_code: 400 
+ code: InvalidParameter 
+ message: <400> InternalError.Algo.InvalidParameter: Value error, batch size is invalid, it should not be larger than 10.: input.contents
+2026-04-15 05:13:02,485 - agent - INFO-vector_store.py:62 - Loading file C:\Users\ccc\Desktop\newcode\agent\data\external\游戏规则.txt...
+2026-04-15 05:13:03,263 - agent - ERROR-vector_store.py:80 - Error loading file C:\Users\ccc\Desktop\newcode\agent\data\external\游戏规则.txt: status_code: 400 
+ code: InvalidParameter 
+ message: <400> InternalError.Algo.InvalidParameter: Value error, batch size is invalid, it should not be larger than 10.: input.contents
+Traceback (most recent call last):
+  File "C:\Users\ccc\Desktop\newcode\agent\rag\vector_store.py", line 75, in load_document
+    self.vector_store.add_documents(split_documents)
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\langchain_core\vectorstores\base.py", line 282, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\langchain_chroma\vectorstores.py", line 508, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 145, in embed_documents
+    embeddings = embed_with_retry(
+                 ^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 73, in embed_with_retry
+    return _embed_with_retry(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\tenacity\__init__.py", line 336, in wrapped_f
+    return copy(f, *args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\tenacity\__init__.py", line 475, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\tenacity\__init__.py", line 376, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\tenacity\__init__.py", line 398, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ccc\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ccc\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\tenacity\__init__.py", line 478, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 60, in _embed_with_retry
+    raise ValueError(
+ValueError: status_code: 400 
+ code: InvalidParameter 
+ message: <400> InternalError.Algo.InvalidParameter: Value error, batch size is invalid, it should not be larger than 10.: input.contents
+2026-04-15 05:13:03,266 - agent - INFO-vector_store.py:62 - Loading file C:\Users\ccc\Desktop\newcode\agent\data\external\游玩技巧.txt...
+2026-04-15 05:13:03,746 - agent - ERROR-vector_store.py:80 - Error loading file C:\Users\ccc\Desktop\newcode\agent\data\external\游玩技巧.txt: status_code: 400 
+ code: InvalidParameter 
+ message: <400> InternalError.Algo.InvalidParameter: Value error, batch size is invalid, it should not be larger than 10.: input.contents
+Traceback (most recent call last):
+  File "C:\Users\ccc\Desktop\newcode\agent\rag\vector_store.py", line 75, in load_document
+    self.vector_store.add_documents(split_documents)
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\langchain_core\vectorstores\base.py", line 282, in add_documents
+    return self.add_texts(texts, metadatas, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\langchain_chroma\vectorstores.py", line 508, in add_texts
+    embeddings = self._embedding_function.embed_documents(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 145, in embed_documents
+    embeddings = embed_with_retry(
+                 ^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 73, in embed_with_retry
+    return _embed_with_retry(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\tenacity\__init__.py", line 336, in wrapped_f
+    return copy(f, *args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\tenacity\__init__.py", line 475, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\tenacity\__init__.py", line 376, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\tenacity\__init__.py", line 398, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ccc\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ccc\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\tenacity\__init__.py", line 478, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\ccc\Desktop\newcode\.venv\Lib\site-packages\langchain_community\embeddings\dashscope.py", line 60, in _embed_with_retry
+    raise ValueError(
+ValueError: status_code: 400 
+ code: InvalidParameter 
+ message: <400> InternalError.Algo.InvalidParameter: Value error, batch size is invalid, it should not be larger than 10.: input.contents
+2026-04-15 05:14:35,693 - agent - INFO-vector_store.py:61 - Loading file C:\Users\ccc\Desktop\newcode\agent\data\external\cs2_100问.txt...
+2026-04-15 05:14:35,698 - agent - INFO-vector_store.py:78 - Processing batch 1/10
+2026-04-15 05:14:36,975 - agent - INFO-vector_store.py:78 - Processing batch 2/10
+2026-04-15 05:14:37,954 - agent - INFO-vector_store.py:78 - Processing batch 3/10
+2026-04-15 05:14:38,877 - agent - INFO-vector_store.py:78 - Processing batch 4/10
+2026-04-15 05:14:39,853 - agent - INFO-vector_store.py:78 - Processing batch 5/10
+2026-04-15 05:14:40,634 - agent - INFO-vector_store.py:78 - Processing batch 6/10
+2026-04-15 05:14:41,471 - agent - INFO-vector_store.py:78 - Processing batch 7/10
+2026-04-15 05:14:42,326 - agent - INFO-vector_store.py:78 - Processing batch 8/10
+2026-04-15 05:14:43,141 - agent - INFO-vector_store.py:78 - Processing batch 9/10
+2026-04-15 05:14:44,026 - agent - INFO-vector_store.py:78 - Processing batch 10/10
+2026-04-15 05:14:44,792 - agent - INFO-vector_store.py:83 - File C:\Users\ccc\Desktop\newcode\agent\data\external\cs2_100问.txt has been loaded successfully.
+2026-04-15 05:14:44,798 - agent - INFO-vector_store.py:61 - Loading file C:\Users\ccc\Desktop\newcode\agent\data\external\比赛介绍.txt...
+2026-04-15 05:14:44,798 - agent - INFO-vector_store.py:78 - Processing batch 1/2
+2026-04-15 05:14:45,554 - agent - INFO-vector_store.py:78 - Processing batch 2/2
+2026-04-15 05:14:46,139 - agent - INFO-vector_store.py:83 - File C:\Users\ccc\Desktop\newcode\agent\data\external\比赛介绍.txt has been loaded successfully.
+2026-04-15 05:14:46,147 - agent - INFO-vector_store.py:61 - Loading file C:\Users\ccc\Desktop\newcode\agent\data\external\游戏规则.txt...
+2026-04-15 05:14:46,148 - agent - INFO-vector_store.py:78 - Processing batch 1/3
+2026-04-15 05:14:46,930 - agent - INFO-vector_store.py:78 - Processing batch 2/3
+2026-04-15 05:14:49,113 - agent - INFO-vector_store.py:78 - Processing batch 3/3
+2026-04-15 05:14:49,885 - agent - INFO-vector_store.py:83 - File C:\Users\ccc\Desktop\newcode\agent\data\external\游戏规则.txt has been loaded successfully.
+2026-04-15 05:14:49,895 - agent - INFO-vector_store.py:61 - Loading file C:\Users\ccc\Desktop\newcode\agent\data\external\游玩技巧.txt...
+2026-04-15 05:14:49,896 - agent - INFO-vector_store.py:78 - Processing batch 1/4
+2026-04-15 05:14:51,114 - agent - INFO-vector_store.py:78 - Processing batch 2/4
+2026-04-15 05:14:52,118 - agent - INFO-vector_store.py:78 - Processing batch 3/4
+2026-04-15 05:14:52,934 - agent - INFO-vector_store.py:78 - Processing batch 4/4
+2026-04-15 05:14:53,497 - agent - INFO-vector_store.py:83 - File C:\Users\ccc\Desktop\newcode\agent\data\external\游玩技巧.txt has been loaded successfully.
+2026-04-15 23:41:27,954 - agent - INFO-vector_store.py:57 - File C:\Users\ccc\Desktop\newcode\agent\data\external\cs2_100问.txt has been loaded.
+2026-04-15 23:41:27,954 - agent - INFO-vector_store.py:57 - File C:\Users\ccc\Desktop\newcode\agent\data\external\比赛介绍.txt has been loaded.
+2026-04-15 23:41:27,956 - agent - INFO-vector_store.py:57 - File C:\Users\ccc\Desktop\newcode\agent\data\external\游戏规则.txt has been loaded.
+2026-04-15 23:41:27,958 - agent - INFO-vector_store.py:57 - File C:\Users\ccc\Desktop\newcode\agent\data\external\游玩技巧.txt has been loaded.
+2026-04-15 23:48:22,006 - agent - INFO-vector_store.py:57 - File C:\Users\ccc\Desktop\newcode\agent\data\external\cs2_100问.txt has been loaded.
+2026-04-15 23:48:22,007 - agent - INFO-vector_store.py:57 - File C:\Users\ccc\Desktop\newcode\agent\data\external\比赛介绍.txt has been loaded.
+2026-04-15 23:48:22,008 - agent - INFO-vector_store.py:57 - File C:\Users\ccc\Desktop\newcode\agent\data\external\游戏规则.txt has been loaded.
+2026-04-15 23:48:22,008 - agent - INFO-vector_store.py:57 - File C:\Users\ccc\Desktop\newcode\agent\data\external\游玩技巧.txt has been loaded.

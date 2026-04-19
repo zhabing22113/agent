@@ -1,0 +1,5 @@
+2026-04-14 00:56:39,794 - agent - INFO-logger_handler.py:41 - This is an info message.
+2026-04-14 00:56:39,794 - agent - DEBUG-logger_handler.py:42 - This is a debug message.
+2026-04-14 00:56:39,794 - agent - WARNING-logger_handler.py:43 - This is a warning message.
+2026-04-14 00:56:39,795 - agent - DEBUG-logger_handler.py:44 - This is a debug message with variable: variable_value
+2026-04-14 00:56:39,795 - agent - ERROR-logger_handler.py:45 - This is an error message.

@@ -1,0 +1,251 @@
+2026-04-19 03:38:37 | INFO  | rag_service     | rag_service.py:28 | RagSummarizeService 初始化成功
+2026-04-19 03:38:49 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: Cs2的基础玩法
+2026-04-19 03:38:49 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:38:53 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 03:38:53 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: rag_summarize
+2026-04-19 03:38:53 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'query': 'Cs2的基础玩法'}
+2026-04-19 03:38:53 | INFO  | rag_service     | rag_service.py:40 | 向量检索启动 | 查询词: Cs2的基础玩法
+2026-04-19 03:38:53 | INFO  | rag_service     | rag_service.py:42 | 向量检索完成 | 命中文档数: 3
+2026-04-19 03:38:53 | INFO  | rag_service     | rag_service.py:69 | RAG链启动 | 参考资料长度: 831字符
+2026-04-19 03:39:00 | INFO  | rag_service     | rag_service.py:73 | RAG链执行成功 | 生成结果长度: 266字符
+2026-04-19 03:39:00 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: rag_summarize
+2026-04-19 03:39:00 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: CS2的基础玩法建议新手从休闲模式开始，该模式无友军伤害、可复活、无经济限制，适合熟悉地图和练习枪法；掌握基础后可尝试死...
+2026-04-19 03:39:00 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:39:12 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 新手推荐那些武器
+2026-04-19 03:39:12 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:39:14 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 03:39:14 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: rag_summarize
+2026-04-19 03:39:14 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'query': '新手推荐那些武器'}
+2026-04-19 03:39:14 | INFO  | rag_service     | rag_service.py:40 | 向量检索启动 | 查询词: 新手推荐那些武器
+2026-04-19 03:39:15 | INFO  | rag_service     | rag_service.py:42 | 向量检索完成 | 命中文档数: 3
+2026-04-19 03:39:15 | INFO  | rag_service     | rag_service.py:69 | RAG链启动 | 参考资料长度: 706字符
+2026-04-19 03:39:19 | INFO  | rag_service     | rag_service.py:73 | RAG链执行成功 | 生成结果长度: 139字符
+2026-04-19 03:39:19 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: rag_summarize
+2026-04-19 03:39:19 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 新手推荐使用冲锋枪如MP9（CT）或MP7（T），因其后坐力小、射速快、移动速度快且近距离容错率高；步枪可选M4A1消音...
+2026-04-19 03:39:19 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:39:38 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 今天是几号，适合打CS吗
+2026-04-19 03:39:38 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:39:40 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 03:39:40 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: get_luck
+2026-04-19 03:39:40 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'date': '今天'}
+2026-04-19 03:39:40 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: get_luck
+2026-04-19 03:39:40 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 你今天今天适合打cs2,绝对上大分！
+2026-04-19 03:39:40 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:41:06 | INFO  | rag_service     | rag_service.py:28 | RagSummarizeService 初始化成功
+2026-04-19 03:41:16 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 今天适合打Cs
+2026-04-19 03:41:16 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:41:18 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 03:41:18 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: get_luck
+2026-04-19 03:41:18 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'date': '今天'}
+2026-04-19 03:41:18 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: get_luck
+2026-04-19 03:41:18 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 你今天适合打cs2,绝对上大分！
+2026-04-19 03:41:18 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:45:37 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 昨天适合打CS吗
+2026-04-19 03:45:37 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:45:39 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 03:45:39 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: get_luck
+2026-04-19 03:45:39 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'date': '昨天'}
+2026-04-19 03:45:39 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: get_luck
+2026-04-19 03:45:39 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 你昨天适合打cs2,绝对上大分！
+2026-04-19 03:45:39 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:46:03 | INFO  | rag_service     | rag_service.py:28 | RagSummarizeService 初始化成功
+2026-04-19 03:46:12 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 昨天适合打CS吗
+2026-04-19 03:46:12 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:46:14 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 03:46:14 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: get_luck
+2026-04-19 03:46:14 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'date': '昨天'}
+2026-04-19 03:46:14 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: get_luck
+2026-04-19 03:46:14 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: [END]你昨天适合打cs2,绝对上大分！
+2026-04-19 03:46:14 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:47:05 | INFO  | rag_service     | rag_service.py:28 | RagSummarizeService 初始化成功
+2026-04-19 03:47:15 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 昨天适合打cs吗
+2026-04-19 03:47:15 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:47:16 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 03:47:16 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: get_luck
+2026-04-19 03:47:16 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'date': '昨天'}
+2026-04-19 03:47:16 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: get_luck
+2026-04-19 03:47:16 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 你昨天适合打cs2,绝对上大分！
+2026-04-19 03:47:16 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:47:46 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 推荐高手用的武器
+2026-04-19 03:47:46 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:47:47 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 03:47:47 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: rag_summarize
+2026-04-19 03:47:47 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'query': '推荐高手用的武器'}
+2026-04-19 03:47:47 | INFO  | rag_service     | rag_service.py:40 | 向量检索启动 | 查询词: 推荐高手用的武器
+2026-04-19 03:47:47 | INFO  | rag_service     | rag_service.py:42 | 向量检索完成 | 命中文档数: 3
+2026-04-19 03:47:47 | INFO  | rag_service     | rag_service.py:69 | RAG链启动 | 参考资料长度: 695字符
+2026-04-19 03:47:50 | INFO  | rag_service     | rag_service.py:73 | RAG链执行成功 | 生成结果长度: 84字符
+2026-04-19 03:47:50 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: rag_summarize
+2026-04-19 03:47:50 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 参考资料中未提及适合高手使用的武器，仅介绍了新手适用的武器（如MP9、MP7、M4A1消音型、P250）以及AK-47和...
+2026-04-19 03:47:50 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:50:11 | INFO  | rag_service     | rag_service.py:28 | RagSummarizeService 初始化成功
+2026-04-19 03:50:20 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 推荐新手用什么武器
+2026-04-19 03:50:20 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:50:21 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 03:50:21 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: rag_summarize
+2026-04-19 03:50:21 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'query': '推荐新手用什么武器'}
+2026-04-19 03:50:21 | INFO  | rag_service     | rag_service.py:40 | 向量检索启动 | 查询词: 推荐新手用什么武器
+2026-04-19 03:50:22 | INFO  | rag_service     | rag_service.py:42 | 向量检索完成 | 命中文档数: 3
+2026-04-19 03:50:22 | INFO  | rag_service     | rag_service.py:69 | RAG链启动 | 参考资料长度: 690字符
+2026-04-19 03:50:25 | INFO  | rag_service     | rag_service.py:73 | RAG链执行成功 | 生成结果长度: 149字符
+2026-04-19 03:50:25 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: rag_summarize
+2026-04-19 03:50:25 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: CS2新手推荐使用冲锋枪，如MP9（CT）或MP7（T），因其后坐力小、射速快、移动速度快且击杀奖励高，适合近距离作战；...
+2026-04-19 03:50:25 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:52:50 | INFO  | rag_service     | rag_service.py:28 | RagSummarizeService 初始化成功
+2026-04-19 03:55:02 | INFO  | rag_service     | rag_service.py:28 | RagSummarizeService 初始化成功
+2026-04-19 03:55:13 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 昨天适合打CS吗
+2026-04-19 03:55:13 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:55:15 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 03:55:15 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: get_luck
+2026-04-19 03:55:15 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'date': '昨天'}
+2026-04-19 03:55:15 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: get_luck
+2026-04-19 03:55:15 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 你昨天适合打cs2,绝对上大分！
+2026-04-19 03:55:15 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:56:12 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: CS怎么玩
+2026-04-19 03:56:12 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:56:14 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 03:56:14 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: rag_summarize
+2026-04-19 03:56:14 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'query': 'CS怎么玩'}
+2026-04-19 03:56:14 | INFO  | rag_service     | rag_service.py:40 | 向量检索启动 | 查询词: CS怎么玩
+2026-04-19 03:56:14 | INFO  | rag_service     | rag_service.py:42 | 向量检索完成 | 命中文档数: 3
+2026-04-19 03:56:14 | INFO  | rag_service     | rag_service.py:69 | RAG链启动 | 参考资料长度: 789字符
+2026-04-19 03:56:18 | INFO  | rag_service     | rag_service.py:73 | RAG链执行成功 | 生成结果长度: 128字符
+2026-04-19 03:56:18 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: rag_summarize
+2026-04-19 03:56:18 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 新手应优先玩休闲模式，该模式无友军伤害、可复活、无经济限制，适合熟悉地图和练习枪法；掌握基础操作后可尝试死斗模式，用于练...
+2026-04-19 03:56:18 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:56:38 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 昨天适合打CS吗
+2026-04-19 03:56:38 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:56:39 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 03:56:39 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: get_luck
+2026-04-19 03:56:39 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'date': '昨天'}
+2026-04-19 03:56:39 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: get_luck
+2026-04-19 03:56:39 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 你昨天适合打cs2,绝对上大分！
+2026-04-19 03:56:39 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:58:33 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 昨天适合打游戏吗
+2026-04-19 03:58:33 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 03:58:34 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 03:58:34 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: get_luck
+2026-04-19 03:58:34 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'date': '昨天'}
+2026-04-19 03:58:34 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: get_luck
+2026-04-19 03:58:34 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 你昨天适合打cs2,绝对上大分！
+2026-04-19 03:58:34 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:00:38 | INFO  | rag_service     | rag_service.py:28 | RagSummarizeService 初始化成功
+2026-04-19 04:00:50 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 昨天适合打游戏吗
+2026-04-19 04:00:50 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:00:51 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 04:00:51 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: get_luck
+2026-04-19 04:00:51 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'date': '昨天'}
+2026-04-19 04:00:51 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: get_luck
+2026-04-19 04:00:51 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 你昨天适合打cs2,绝对上大分！
+2026-04-19 04:00:51 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:00:59 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 你是谁
+2026-04-19 04:00:59 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:01:19 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 你能告诉我你的思考过程吗
+2026-04-19 04:01:19 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:02:19 | INFO  | rag_service     | rag_service.py:28 | RagSummarizeService 初始化成功
+2026-04-19 04:02:30 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 今天适合打游戏嘛
+2026-04-19 04:02:30 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:02:32 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 04:02:32 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: get_luck
+2026-04-19 04:02:32 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'date': '今天'}
+2026-04-19 04:02:32 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: get_luck
+2026-04-19 04:02:32 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 你今天适合打cs2,绝对上大分！
+2026-04-19 04:02:32 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:04:28 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 今天适合打CS吗
+2026-04-19 04:04:28 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:04:30 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 04:04:30 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: get_luck
+2026-04-19 04:04:30 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'date': '今天'}
+2026-04-19 04:04:30 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: get_luck
+2026-04-19 04:04:30 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 你今天适合打cs2,绝对上大分！
+2026-04-19 04:04:30 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:04:41 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 能给出思考过程吗
+2026-04-19 04:04:41 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:05:38 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 推荐几把新手用的武器，展现思路
+2026-04-19 04:05:38 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:05:40 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 04:05:40 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: rag_summarize
+2026-04-19 04:05:40 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'query': '推荐几把新手用的武器，展现思路'}
+2026-04-19 04:05:40 | INFO  | rag_service     | rag_service.py:40 | 向量检索启动 | 查询词: 推荐几把新手用的武器，展现思路
+2026-04-19 04:05:40 | INFO  | rag_service     | rag_service.py:42 | 向量检索完成 | 命中文档数: 3
+2026-04-19 04:05:40 | INFO  | rag_service     | rag_service.py:69 | RAG链启动 | 参考资料长度: 698字符
+2026-04-19 04:05:45 | INFO  | rag_service     | rag_service.py:73 | RAG链执行成功 | 生成结果长度: 145字符
+2026-04-19 04:05:45 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: rag_summarize
+2026-04-19 04:05:45 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: CS2新手推荐使用冲锋枪MP9（CT方）或MP7（T方），因其后坐力小、射速快、移动速度快且近距离容错率高；步枪可选M4...
+2026-04-19 04:05:45 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:08:30 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 今天适合打cs吗
+2026-04-19 04:08:30 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:08:33 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 04:08:33 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: get_luck
+2026-04-19 04:08:33 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'date': '今天'}
+2026-04-19 04:08:33 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: get_luck
+2026-04-19 04:08:33 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 你今天适合打cs2,绝对上大分！
+2026-04-19 04:08:33 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:08:57 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 推荐几把新手用的武器，展示思路
+2026-04-19 04:08:57 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:08:58 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 04:08:58 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: rag_summarize
+2026-04-19 04:08:58 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'query': '推荐几把新手用的武器，展示思路'}
+2026-04-19 04:08:58 | INFO  | rag_service     | rag_service.py:40 | 向量检索启动 | 查询词: 推荐几把新手用的武器，展示思路
+2026-04-19 04:08:59 | INFO  | rag_service     | rag_service.py:42 | 向量检索完成 | 命中文档数: 3
+2026-04-19 04:08:59 | INFO  | rag_service     | rag_service.py:69 | RAG链启动 | 参考资料长度: 698字符
+2026-04-19 04:09:02 | INFO  | rag_service     | rag_service.py:73 | RAG链执行成功 | 生成结果长度: 137字符
+2026-04-19 04:09:02 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: rag_summarize
+2026-04-19 04:09:02 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 新手推荐使用冲锋枪MP9（CT）或MP7（T），因其后坐力小、射速快、移动速度快、击杀奖励高，近距离容错率高；步枪可选M...
+2026-04-19 04:09:02 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:09:18 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 推荐几把新手用的武器，告诉我思路
+2026-04-19 04:09:18 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:09:20 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 04:09:20 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: rag_summarize
+2026-04-19 04:09:20 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'query': '推荐几把新手用的武器，告诉我思路'}
+2026-04-19 04:09:20 | INFO  | rag_service     | rag_service.py:40 | 向量检索启动 | 查询词: 推荐几把新手用的武器，告诉我思路
+2026-04-19 04:09:21 | INFO  | rag_service     | rag_service.py:42 | 向量检索完成 | 命中文档数: 3
+2026-04-19 04:09:21 | INFO  | rag_service     | rag_service.py:69 | RAG链启动 | 参考资料长度: 706字符
+2026-04-19 04:09:25 | INFO  | rag_service     | rag_service.py:73 | RAG链执行成功 | 生成结果长度: 174字符
+2026-04-19 04:09:25 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: rag_summarize
+2026-04-19 04:09:25 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 新手推荐使用冲锋枪如MP9（CT）或MP7（T），因其后坐力小、射速快、移动速度快且近距离容错率高；步枪可选M4A1消音...
+2026-04-19 04:09:25 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:09:51 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 推荐几把新手用的武器，展示你的思考过程
+2026-04-19 04:09:51 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:10:03 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 04:10:03 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: rag_summarize
+2026-04-19 04:10:03 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'query': '推荐几把新手用的武器'}
+2026-04-19 04:10:03 | INFO  | rag_service     | rag_service.py:40 | 向量检索启动 | 查询词: 推荐几把新手用的武器
+2026-04-19 04:10:04 | INFO  | rag_service     | rag_service.py:42 | 向量检索完成 | 命中文档数: 3
+2026-04-19 04:10:04 | INFO  | rag_service     | rag_service.py:69 | RAG链启动 | 参考资料长度: 698字符
+2026-04-19 04:10:07 | INFO  | rag_service     | rag_service.py:73 | RAG链执行成功 | 生成结果长度: 124字符
+2026-04-19 04:10:07 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: rag_summarize
+2026-04-19 04:10:07 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 新手推荐使用冲锋枪MP9（CT）或MP7（T），后坐力小、射速快、移动速度快、容错率高；步枪可选M4A1消音型，弹道稳定...
+2026-04-19 04:10:07 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:13:33 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 今天适合打CS吗
+2026-04-19 04:13:33 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:13:35 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 04:13:35 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: get_luck
+2026-04-19 04:13:35 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'date': '今天'}
+2026-04-19 04:13:35 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: get_luck
+2026-04-19 04:13:35 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 你今天适合打cs2,绝对上大分！
+2026-04-19 04:13:35 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:13:49 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: 传输
+2026-04-19 04:13:49 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:13:50 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 04:13:50 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: rag_summarize
+2026-04-19 04:13:50 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'query': '传输'}
+2026-04-19 04:13:50 | INFO  | rag_service     | rag_service.py:40 | 向量检索启动 | 查询词: 传输
+2026-04-19 04:13:51 | INFO  | rag_service     | rag_service.py:42 | 向量检索完成 | 命中文档数: 3
+2026-04-19 04:13:51 | INFO  | rag_service     | rag_service.py:69 | RAG链启动 | 参考资料长度: 542字符
+2026-04-19 04:13:53 | INFO  | rag_service     | rag_service.py:73 | RAG链执行成功 | 生成结果长度: 96字符
+2026-04-19 04:13:53 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: rag_summarize
+2026-04-19 04:13:53 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 在CS2中，传输（穿墙）能力因武器类型而异：步枪和狙击枪可穿透薄墙、木箱、门，而冲锋枪和手枪几乎无法穿墙；穿墙后子弹伤害...
+2026-04-19 04:13:53 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:14:10 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 1 | 最新输入: CS2怎么玩，告诉我思考过程
+2026-04-19 04:14:10 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
+2026-04-19 04:14:11 | INFO  | middleware      | middleware.py:35 | ---------------------------------------------
+2026-04-19 04:14:11 | INFO  | middleware      | middleware.py:36 | 工具调用 -> 名称: rag_summarize
+2026-04-19 04:14:11 | INFO  | middleware      | middleware.py:37 | 工具调用 -> 参数: {'query': 'CS2怎么玩'}
+2026-04-19 04:14:11 | INFO  | rag_service     | rag_service.py:40 | 向量检索启动 | 查询词: CS2怎么玩
+2026-04-19 04:14:12 | INFO  | rag_service     | rag_service.py:42 | 向量检索完成 | 命中文档数: 3
+2026-04-19 04:14:12 | INFO  | rag_service     | rag_service.py:69 | RAG链启动 | 参考资料长度: 857字符
+2026-04-19 04:14:16 | INFO  | rag_service     | rag_service.py:73 | RAG链执行成功 | 生成结果长度: 154字符
+2026-04-19 04:14:16 | INFO  | middleware      | middleware.py:41 | 工具执行 -> 成功: rag_summarize
+2026-04-19 04:14:16 | INFO  | middleware      | middleware.py:74 | 模型调用 -> 消息数: 3 | 最新输入: 新手建议先玩休闲模式，该模式无友军伤害、可复活、无经济限制，适合熟悉地图和练习枪法；掌握基础操作后可尝试死斗模式，重点练...
+2026-04-19 04:14:16 | DEBUG | middleware      | middleware.py:92 | 提示词切换 -> 使用默认系统提示词
